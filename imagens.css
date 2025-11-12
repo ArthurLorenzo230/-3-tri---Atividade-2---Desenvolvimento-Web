@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Imagens do Google</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <a href="index.html">Pesquisa Google</a>
+        <a href="advanced.html">Pesquisa Avançada</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google">
+        </div>
+
+        <!-- Search Form -->
+        <form class="search-form" action="https://www.google.com/search" method="GET">
+            <input type="hidden" name="tbm" value="isch">
+            
+            <div class="search-box">
+                <div class="search-icon">🔍</div>
+                <input class="search-input" type="text" name="q" autofocus>
+            </div>
+            
+            <div class="buttons">
+                <button class="btn" type="submit">Pesquisa de Imagens</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
